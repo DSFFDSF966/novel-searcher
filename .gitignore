@@ -1,0 +1,6 @@
+.xs_cache/
+__pycache__/
+*.progress
+*.fp
+*.bak
+*.txt
